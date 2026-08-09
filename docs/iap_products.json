@@ -1,0 +1,28 @@
+{
+  "app_name": "Work Hours",
+  "application_id": "com.workhoursmng.workhours",
+  "remote_config_url": "https://api2.blwsmartware.net/N225.json",
+  "product_prefix": "wh",
+  "products": {
+    "consumables": [
+      {"id": "wh_pack_1", "coins": 50},
+      {"id": "wh_pack_2", "coins": 100},
+      {"id": "wh_pack_3", "coins": 200},
+      {"id": "wh_pack_4", "coins": 350},
+      {"id": "wh_pack_5", "coins": 500},
+      {"id": "wh_pack_6", "coins": 750},
+      {"id": "wh_pack_7", "coins": 1000},
+      {"id": "wh_pack_8", "coins": 1500},
+      {"id": "wh_pack_9", "coins": 2200},
+      {"id": "wh_pack_10", "coins": 3000}
+    ],
+    "non_consumables": [
+      {"id": "wh_remove_ads", "type": "remove_ads"}
+    ]
+  },
+  "remote_config": {
+    "disable_field": "disable",
+    "disable_value": 1,
+    "behavior_when_disabled": "Hide Google Billing UI, keep coin shop for earned coins"
+  }
+}
